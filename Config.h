@@ -1,9 +1,9 @@
-//OnStep 4.x Config.h - Dobsonian ALTAZM, CNC3 (WeMos D1 R32), 2x DRV8825
+// OnStep 4.x Config.h - Dobsonian ALTAZM, CNC3 (WeMos D1 R32), 2x DRV8825
 #define PINMAP CNC3
 #define SERIAL_A_BAUD_DEFAULT 9600
 #define SERIAL_B_BAUD_DEFAULT 9600
 #define SERIAL_B_ESP_FLASHING OFF
-#define SERIAL_C_BAUD_DEFAULT OFF
+#define SERIAL_C_BAUD_DEFAULT ON
 #define SERIAL_C_BLUETOOTH_NAME "OnStep"
 #define MOUNT_TYPE ALTAZM
 #define LED_STATUS ON
